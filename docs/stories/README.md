@@ -82,18 +82,18 @@ split it into separate story documents and update the parent epic.
 - [STORY-020. Restrict Swagger to Development](STORY-020-restrict-swagger-to-development.md) —
   complete; merged to backend `dev` with passing CI; EPIC-004.
 - [STORY-021. Separate public page discovery from authoring](STORY-021-separate-public-page-discovery-from-authoring.md) —
-  implementation complete; physical-device acceptance is tracked in STORY-027; EPIC-004.
+  complete for development; physical-device workflow accepted; EPIC-004.
 - [STORY-022. Enforce authoring permissions in the API](STORY-022-enforce-authoring-permissions-in-the-api.md) —
-  in progress; deployed with sampled hosted verification; EPIC-004.
+  complete for development; further hosted verification deferred; EPIC-004.
 - [STORY-023. Apply origin and request limits](STORY-023-apply-origin-and-request-limits.md) —
   complete; merged with passing CI and deployed; hosted checks are sampled; EPIC-004.
 - [STORY-024. Validate content before storage](STORY-024-validate-content-before-storage.md) —
   complete; backend, web, and shared tracking PRs merged with passing CI; EPIC-004.
 - [STORY-025. Enable passkey sign-in for Content Studio](STORY-025-enable-passkey-sign-in-for-content-studio.md) —
-  in progress; account-based sign-in and Site Admin workflows observed; EPIC-004.
+  complete for development; additional hosted security and recovery checks deferred; EPIC-004.
 - [STORY-026. Deploy the shared development environment](STORY-026-deploy-shared-development-environment.md) —
-  in progress; backend and Studio deployed; operational follow-ups remain; EPIC-004.
+  complete for development; operational follow-ups remain; EPIC-004.
 - [STORY-027. Validate the deployed system on a physical iPhone](STORY-027-validate-deployed-system-on-physical-iphone.md) —
-  physical author-to-reader workflow accepted; epic integration remains; EPIC-004.
+  complete for development; physical author-to-reader workflow accepted; EPIC-004.
 - [STORY-028. Register an account from iOS](STORY-028-register-an-account-from-ios.md) —
-  in progress; Debug registration validated on a physical iPhone; EPIC-004.
+  complete for development; paired-account sign-in test deferred; EPIC-004.

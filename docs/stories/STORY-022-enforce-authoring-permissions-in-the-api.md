@@ -1,12 +1,13 @@
 # STORY-022. Enforce authoring permissions in the API
 
-- **Status:** In progress; route policies, CSRF enforcement, editorial audit,
+- **Status:** Complete for the approved development scope; route policies, CSRF enforcement, editorial audit,
   and test-host identity checks are merged to backend `dev` in
   [discover-jesus-backend#22](https://github.com/Goody3/discover-jesus-backend/pull/22).
   The WebAuthn CI configuration and account-scoped lifecycle assertions were
   fixed in [discover-jesus-backend#25](https://github.com/Goody3/discover-jesus-backend/pull/25);
   backend build/test and dependency-scan CI now pass. The boundary has been
-  deployed to development; hosted validation remains incomplete.
+  deployed to development. Further hosted verification remains unverified
+  and is deferred as recorded in EPIC-004.
 - **Epic:** [EPIC-004](../epics/EPIC-004-secure-content-authoring-and-access.md)
 - **Priority:** Before passkey cutover
 - **Dependencies:** [STORY-019](STORY-019-build-user-account-and-author-grant-foundation.md)

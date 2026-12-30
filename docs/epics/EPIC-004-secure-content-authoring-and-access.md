@@ -1,6 +1,7 @@
 # EPIC-004. Secure content authoring and access
 
-- **Status:** In progress. Self-registration from a signed iOS Debug build,
+- **Status:** Complete for the approved development scope. Self-registration
+  from a signed iOS Debug build,
   passkey sign-in, Site Admin grant management, publication, and the
   author-to-reader workflow on a physical iPhone have been observed in the
   deployed development environment. The owner confirmed reader rendering,
@@ -8,15 +9,15 @@
   [STORY-026](../stories/STORY-026-deploy-shared-development-environment.md)
   and [STORY-027](../stories/STORY-027-validate-deployed-system-on-physical-iphone.md)
   for evidence and limitations.
-  The owner accepted the physical workflow; integration remains open. The
+  The owner accepted the physical workflow. The
   backend, Studio, and iOS checkpoints were merged to `dev` after passing PR
-  checks:
+  checks, and their post-merge `dev` CI runs passed:
   [backend #27](https://github.com/Goody3/discover-jesus-backend/pull/27),
   [Studio #14](https://github.com/Goody3/discover-jesus-web/pull/14), and
   [iOS #8](https://github.com/Goody3/discover-jesus-ios/pull/8).
-  Shared documentation integration is in progress; the separate shared
-  OpenAPI contract is unchanged. The owner deferred the additional hosted and
-  operational checks listed below. Release-build registration is future work.
+  The separate shared OpenAPI contract is unchanged. The owner deferred the
+  additional checks listed below. Release-build registration is future work;
+  this closeout does not establish production readiness.
 - **Focused confidence check:** On 2026-12-29, six local backend tests passed
   for authoring authorization and CSRF, Site Admin access, registration
   duplicate and expiry handling, author sign-in, and operator recovery.
@@ -129,6 +130,8 @@ passkey proves identity but does not confer authoring access.
   - Repeating a deployment of identical artifacts. The owner accepted the
     deployments and hosted checks already performed for development closeout.
     The Studio dependency patch merged later has not been deployed.
+  - Seven moderate Studio dependency audit findings remain; the high-severity
+    audit gate passed after the dependency update.
 
   These are follow-up work, not passing results or permission to remove
   protections. Loss of key material could interrupt registration or sessions.
@@ -200,8 +203,8 @@ change live content before granting draft-edit access.
 
 ## Delivery order
 
-The earlier implementation sequence is recorded below. The remaining focus is
-closing the open verification, integration, and acceptance work.
+The earlier implementation sequence is recorded below. Deferred verification
+and operational work remain as described above.
 
 1. Build the account and permission foundation (STORY-019). No login is
    delivered at this stage. Land the independent Swagger and published-reader
@@ -222,11 +225,11 @@ closing the open verification, integration, and acceptance work.
 |---|---|---|
 | STORY-019 | [Build the user account and author grant foundation](../stories/STORY-019-build-user-account-and-author-grant-foundation.md) | Complete; merged to backend `dev`, including passing SQL Server CI |
 | STORY-020 | [Restrict Swagger to Development](../stories/STORY-020-restrict-swagger-to-development.md) | Complete |
-| STORY-021 | [Separate public page discovery from authoring](../stories/STORY-021-separate-public-page-discovery-from-authoring.md) | Implementation complete; backend and iOS merged; device smoke deferred to STORY-027 |
-| STORY-022 | [Enforce authoring permissions in the API](../stories/STORY-022-enforce-authoring-permissions-in-the-api.md) | In progress; implementation and CI fixes merged to backend `dev` with passing SQL Server CI; shared-environment validation remains |
+| STORY-021 | [Separate public page discovery from authoring](../stories/STORY-021-separate-public-page-discovery-from-authoring.md) | Complete for development; physical-device acceptance substituted for interactive simulator smoke |
+| STORY-022 | [Enforce authoring permissions in the API](../stories/STORY-022-enforce-authoring-permissions-in-the-api.md) | Complete for development; local tests and sampled hosted checks accepted; further hosted verification deferred |
 | STORY-023 | [Apply origin and request limits](../stories/STORY-023-apply-origin-and-request-limits.md) | Complete; merged to backend `dev` with passing CI; deployed checks are sampled and have documented limitations |
 | STORY-024 | [Validate content before storage](../stories/STORY-024-validate-content-before-storage.md) | Complete; backend, web, and shared tracking PRs merged; backend and web CI passed |
-| STORY-025 | [Enable passkey sign-in for Content Studio](../stories/STORY-025-enable-passkey-sign-in-for-content-studio.md) | In progress; account-based sign-in and Site Admin workflows observed; integration remains; additional hosted checks deferred |
-| STORY-026 | [Deploy the shared development environment](../stories/STORY-026-deploy-shared-development-environment.md) | In progress; API and Studio deployed over HTTPS; operational checks deferred |
-| STORY-027 | [Validate the deployed system on a physical iPhone](../stories/STORY-027-validate-deployed-system-on-physical-iphone.md) | Physical registration and author-to-reader workflow accepted; epic integration remains |
-| STORY-028 | [Register an account from iOS](../stories/STORY-028-register-an-account-from-ios.md) | In progress; Debug registration validated on an iPhone; remaining acceptance checks are open; Release registration is future work |
+| STORY-025 | [Enable passkey sign-in for Content Studio](../stories/STORY-025-enable-passkey-sign-in-for-content-studio.md) | Complete for development; account-based sign-in and Site Admin workflows observed; additional hosted checks deferred |
+| STORY-026 | [Deploy the shared development environment](../stories/STORY-026-deploy-shared-development-environment.md) | Complete for development; HTTPS deployments accepted; operational checks deferred |
+| STORY-027 | [Validate the deployed system on a physical iPhone](../stories/STORY-027-validate-deployed-system-on-physical-iphone.md) | Complete for development; physical registration and author-to-reader workflow accepted |
+| STORY-028 | [Register an account from iOS](../stories/STORY-028-register-an-account-from-ios.md) | Complete for development; paired-account sign-in test deferred; Release registration is future work |

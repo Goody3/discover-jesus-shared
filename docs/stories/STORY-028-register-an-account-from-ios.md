@@ -1,9 +1,8 @@
 # STORY-028. Register an account from iOS
 
-- **Status:** In progress; one debug-only physical iPhone registration has
-  succeeded against the hosted development API. Remaining acceptance checks
-  are open; Release-build registration is future work, not an EPIC-004
-  closeout requirement.
+- **Status:** Complete for the approved development scope; Debug registration
+  succeeded on a physical iPhone. The paired-account sign-in test is deferred
+  and Release-build registration is future work.
 - **Epic:** [EPIC-004](../epics/EPIC-004-secure-content-authoring-and-access.md)
 - **Priority:** Next identity milestone
 - **Dependencies:** Account foundation in [STORY-019](STORY-019-build-user-account-and-author-grant-foundation.md);

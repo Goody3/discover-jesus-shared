@@ -1,10 +1,9 @@
 # STORY-025. Enable passkey sign-in for Content Studio
 
-- **Status:** In progress; account-based Studio sign-in and Site Admin grant
+- **Status:** Complete for the approved development scope; account-based Studio sign-in and Site Admin grant
   management have been exercised in development. Backend and Studio
-  checkpoints have been merged to `dev`; shared documentation integration
-  remains. Additional hosted security and recovery checks have been deferred
-  for development closeout.
+  checkpoints have been merged to `dev`. Additional hosted security and
+  recovery checks have been deferred and remain unverified.
 - **Decision date:** 2026-11-21
 - **Epic:** [EPIC-004](../epics/EPIC-004-secure-content-authoring-and-access.md)
 - **Priority:** Final feature milestone

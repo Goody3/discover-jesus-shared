@@ -1,7 +1,7 @@
 # STORY-027. Validate the deployed system on a physical iPhone
 
-- **Status:** Physical iPhone workflow accepted by the owner; epic integration
-  remains in progress.
+- **Status:** Complete for development; the owner accepted the physical iPhone
+  workflow subject to the deferrals recorded in EPIC-004.
 - **Epic:** [EPIC-004](../epics/EPIC-004-secure-content-authoring-and-access.md)
 - **Priority:** Epic completion gate
 - **Dependencies:** [STORY-021](STORY-021-separate-public-page-discovery-from-authoring.md),

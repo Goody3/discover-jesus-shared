@@ -1,6 +1,7 @@
 # STORY-026. Deploy the shared development environment
 
-- **Status:** Development deployment and hosted validation in progress. The
+- **Status:** Complete for the approved development scope; operational
+  checks remain unverified and are deferred as recorded in EPIC-004. The
   initial protected backend and passkey-enabled Content Studio were merged to
   their `dev` branches with passing CI; the later Site Admin changes merged in
   [backend #27](https://github.com/Goody3/discover-jesus-backend/pull/27)

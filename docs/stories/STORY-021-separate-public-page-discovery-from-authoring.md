@@ -1,9 +1,10 @@
 # STORY-021. Separate public page discovery from authoring
 
-- **Status:** Implementation complete; [backend PR](https://github.com/Goody3/discover-jesus-backend/pull/18)
+- **Status:** Complete for development; [backend PR](https://github.com/Goody3/discover-jesus-backend/pull/18)
   and [iOS PR](https://github.com/Goody3/discover-jesus-ios/pull/7) merged to
-  their respective `dev` branches. Interactive simulator smoke testing is
-  deferred to [STORY-027](STORY-027-validate-deployed-system-on-physical-iphone.md).
+  their respective `dev` branches. The owner accepted the physical-device
+  workflow in [STORY-027](STORY-027-validate-deployed-system-on-physical-iphone.md)
+  instead of the interactive simulator smoke test.
 - **Epic:** [EPIC-004](../epics/EPIC-004-secure-content-authoring-and-access.md)
 - **Priority:** Before the authoring cutover
 - **Dependencies:** None
