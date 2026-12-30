@@ -1,8 +1,11 @@
 # STORY-024. Validate content before storage
 
-- **Status:** In progress; backend and Content Studio implementation is locally
-  validated on `feature/story-024-content-validation`; SQL Server integration
-  and remote CI remain.
+- **Status:** Complete; backend PR
+  [discover-jesus-backend#20](https://github.com/Goody3/discover-jesus-backend/pull/20),
+  web PR [discover-jesus-web#11](https://github.com/Goody3/discover-jesus-web/pull/11),
+  and shared tracking PR
+  [discover-jesus-shared#21](https://github.com/Goody3/discover-jesus-shared/pull/21)
+  are merged to `dev`; backend and web CI passed.
 - **Epic:** [EPIC-004](../epics/EPIC-004-secure-content-authoring-and-access.md)
 - **Priority:** Before passkey cutover
 - **Dependencies:** EPIC-003 contract baselines
@@ -50,10 +53,10 @@ that invalid payloads are not stored or published.
 
 ## Implementation progress
 
-Backend validation now enforces the agreed management and modern-content rules.
-The checked-in backend OpenAPI snapshot documents request constraints, and the
+Backend validation enforces the agreed management and modern-content rules. The
+checked-in backend OpenAPI snapshot documents request constraints, and the
 Content Studio surfaces field-level Problem Details validation errors. Local
 checks passed: 56 backend tests that do not require SQL Server, 40 web tests,
 web lint/build/API contract verification, and backend OpenAPI snapshot parity.
-The backend and web changes remain unmerged; SQL Server integration tests and
-remote CI are still required before completion.
+The backend CI, including SQL Server integration coverage, and web CI passed
+after merge.

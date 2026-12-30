@@ -77,10 +77,23 @@ split it into separate story documents and update the parent epic.
   `dev` CI verification and compatibility gaps documented; EPIC-003.
 - [STORY-017. Retire legacy component-type fallbacks](STORY-017-retire-legacy-component-type-fallbacks.md) —
   proposed; inventory and owner approval required before removal; EPIC-003.
+- [STORY-019. Build the user account and author grant foundation](STORY-019-build-user-account-and-author-grant-foundation.md) —
+  complete; merged to backend `dev` with SQL Server CI passing; EPIC-004.
+- [STORY-020. Restrict Swagger to Development](STORY-020-restrict-swagger-to-development.md) —
+  complete; merged to backend `dev` with passing CI; EPIC-004.
+- [STORY-021. Separate public page discovery from authoring](STORY-021-separate-public-page-discovery-from-authoring.md) —
+  complete for development; physical-device workflow accepted; EPIC-004.
+- [STORY-022. Enforce authoring permissions in the API](STORY-022-enforce-authoring-permissions-in-the-api.md) —
+  complete for development; further hosted verification deferred; EPIC-004.
 - [STORY-023. Apply origin and request limits](STORY-023-apply-origin-and-request-limits.md) —
-  complete; merged to backend `dev` in
-  [discover-jesus-backend#19](https://github.com/Goody3/discover-jesus-backend/pull/19)
-  with passing CI; not deployed; EPIC-004.
+  complete; merged with passing CI and deployed; hosted checks are sampled; EPIC-004.
 - [STORY-024. Validate content before storage](STORY-024-validate-content-before-storage.md) —
-  in progress; backend and Content Studio changes locally validated; SQL Server
-  integration and remote CI remain; EPIC-004.
+  complete; backend, web, and shared tracking PRs merged with passing CI; EPIC-004.
+- [STORY-025. Enable passkey sign-in for Content Studio](STORY-025-enable-passkey-sign-in-for-content-studio.md) —
+  complete for development; additional hosted security and recovery checks deferred; EPIC-004.
+- [STORY-026. Deploy the shared development environment](STORY-026-deploy-shared-development-environment.md) —
+  complete for development; operational follow-ups remain; EPIC-004.
+- [STORY-027. Validate the deployed system on a physical iPhone](STORY-027-validate-deployed-system-on-physical-iphone.md) —
+  complete for development; physical author-to-reader workflow accepted; EPIC-004.
+- [STORY-028. Register an account from iOS](STORY-028-register-an-account-from-ios.md) —
+  complete for development; paired-account sign-in test deferred; EPIC-004.

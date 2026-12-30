@@ -36,3 +36,7 @@ rationale.
   accepted backend `PublicId` identity, top-level semantic-role placement, and
   linked migration of immutable revisions; role vocabulary and execution
   mechanics remain open.
+- [0007. Content Studio passkey authentication](0007-content-studio-passkey-authentication.md) —
+  records the initial invitation-based passkey design.
+- [0008. Self-registration and shared account identity](0008-self-registration-and-shared-account-identity.md) —
+  proposed account-based direction and development recovery safeguards.
