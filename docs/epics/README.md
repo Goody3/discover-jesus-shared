@@ -37,7 +37,7 @@ parent epic.
   verification, web types, and iOS fixture checks complete with merged CI verified.
   UUID management migration started; legacy removal remains approval-gated.
 - [EPIC-004. Secure content authoring and access](EPIC-004-secure-content-authoring-and-access.md) —
-  proposed.
+  in progress; development workflows observed; integration and final acceptance remain.
 - [EPIC-005. Reliable and consistent API behavior](EPIC-005-reliable-and-consistent-api-behavior.md) —
   proposed.
 - [EPIC-006. Maintainable client and service structure](EPIC-006-maintainable-client-and-service-structure.md) —
