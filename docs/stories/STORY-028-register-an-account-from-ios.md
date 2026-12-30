@@ -480,6 +480,9 @@ were saved in checkpoint commit `e371694`, merged in
 On 2026-12-29, the owner deferred verification of Data Protection key-ring
 durability and isolation for development epic closeout. This remains
 unverified follow-up work; key loss could interrupt registration or sessions.
+The owner also deferred a single test that registers two accounts sharing a
+profile detail and signs in as each. Local tests registered partial matches and
+separately exercised account-bound sign-in, but did not test that pair.
 
 ## Acceptance criteria
 
@@ -555,8 +558,9 @@ unverified follow-up work; key loss could interrupt registration or sessions.
 
 - Test successful registration and invalid, expired, repeated, and interrupted
   passkey registration attempts, including denial of authoring privileges.
-- Test separate accounts sharing individual details, and verify that each
-  passkey authenticates its associated account.
+- Test separate accounts sharing individual details and account-bound sign-in.
+  A combined test that signs in as both accounts is deferred for development
+  closeout and remains unverified.
 - Test that a normalized full match is rejected at both start and completion,
   including simultaneous attempts and legacy confirmation, and partial matches
   can register. Verify editing remains available.

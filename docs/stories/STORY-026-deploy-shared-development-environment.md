@@ -86,6 +86,11 @@
   matched the prepared files by SHA-256; existing assets, `web.config`, and
   `.well-known` were not replaced.
 
+  On 2026-12-29, the owner accepted the deployments and hosted checks already
+  performed for development closeout without repeating a same-artifact
+  redeployment. The later Studio dependency patch merged to `dev` has not been
+  deployed to the development site.
+
   The owner signed in with the bootstrapped account's passkey; Studio showed
   `SiteAdmin` and the account list. A temporary self-grant and revocation of
   `DraftEditor` each produced an access-updated message and refreshed the
@@ -1306,16 +1311,17 @@ operator's process after it is no longer needed.
   authorization, CSRF, cookie/session expiry, existing-session revocation,
   credential-revocation, and recovery checks for EPIC-004 development
   closeout. They remain unverified follow-up work; see EPIC-004.
-- Redeploy the same recorded artifacts, repeat the checks, and validate the
-  author-to-reader workflow on a physical iPhone per
+- Validate the author-to-reader workflow on a physical iPhone per
   [STORY-027](STORY-027-validate-deployed-system-on-physical-iphone.md).
-  Do not expose the environment to testers until the intended reader and
-  protected-author checks pass.
+  Repeating deployment of identical artifacts is deferred for development
+  closeout. Do not expose the environment to testers until the intended reader
+  and protected-author checks pass.
 
 ## Completion checks
 
-- Redeploy the backend and Studio using the documented process, then verify
-  HTTPS access from outside the development machine.
+- Record the backend and Studio deployment process and verify HTTPS access
+  from outside the development machine. The owner accepted the deployments
+  already performed without a same-artifact redeployment.
 - Confirm the deployed versions, intended SQL Server target, and test
   account setup. Verify Swagger is unavailable and anonymous access is
   limited to the intended surfaces.

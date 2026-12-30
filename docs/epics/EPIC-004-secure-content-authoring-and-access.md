@@ -123,6 +123,12 @@ passkey proves identity but does not confer authoring access.
     bootstrap CLI.
   - Data Protection key-ring durability and isolation, and access controls and
     key management for the encrypted account-to-person record.
+  - Signing in as both accounts in one test after registering two accounts
+    with a shared profile detail. Local tests registered partial matches and
+    separately tested account-bound sign-in, but did not exercise that pair.
+  - Repeating a deployment of identical artifacts. The owner accepted the
+    deployments and hosted checks already performed for development closeout.
+    The Studio dependency patch merged later has not been deployed.
 
   These are follow-up work, not passing results or permission to remove
   protections. Loss of key material could interrupt registration or sessions.
