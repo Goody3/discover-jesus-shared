@@ -19,7 +19,7 @@ preview. The API wrapper in `src/api.ts`, the page and reusable-component
 editors, and error handling were untested. The implementation uses Vitest and
 React Testing Library. Tests should check behavior rather than internal
 structure, because `App.tsx` will be split later under
-[EPIC-006](../epics/EPIC-006-maintainable-client-and-service-structure.md).
+[EPIC-007](../epics/EPIC-007-maintainable-client-and-service-structure.md).
 Implementation belongs in the `discover-jesus-web` repository.
 
 ## Acceptance criteria

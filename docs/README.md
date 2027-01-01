@@ -8,6 +8,8 @@ and unanswered questions visible.
 
 - [Platform vision](vision.md) - high-level direction, audience, outcomes, and
   guiding principles to be defined by the platform owner.
+- [Content hierarchy and growth](content-hierarchy.md) - proposed structure,
+  page frame and page estimates for a multi-site church.
 - [Component store proposal](components/component-catalog-proposal.md) -
   preliminary component catalog based on the local Content Studio pages.
 - [Embedded component library examples](components/embedded-component-library-examples.md) -

@@ -48,7 +48,7 @@ Implementation belongs in the `discover-jesus-ios` repository.
 
 - UI automation tests and snapshot tests.
 - Refactoring beyond small seams needed for testing; the file split belongs to
-  [EPIC-006](../epics/EPIC-006-maintainable-client-and-service-structure.md).
+  [EPIC-007](../epics/EPIC-007-maintainable-client-and-service-structure.md).
 - Removing the legacy fallbacks ([EPIC-003](../epics/EPIC-003-contract-integrity-across-products.md)).
 
 ## Dependencies and constraints
