@@ -99,3 +99,5 @@ split it into separate story documents and update the parent epic.
   complete for development; paired-account sign-in test deferred; EPIC-004.
 - [STORY-029. Visually compose page text](STORY-029-visually-compose-page-text.md) —
   in progress; first visual authoring increment implemented locally; EPIC-005.
+- [STORY-030. Show pages in the reader frame on iPhone](STORY-030-show-pages-in-the-reader-frame-on-iphone.md) —
+  proposed; EPIC-005.

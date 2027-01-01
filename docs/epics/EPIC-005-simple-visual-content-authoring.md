@@ -39,11 +39,14 @@ JSON or implementation terminology for common tasks.
 Authoring is designed around the proposed
 [content hierarchy](../content-hierarchy.md). Page content is shown inside a
 frame with breadcrumb navigation across the top and a bottom menu of
-**Home | Discover | Grow | My Group**. Authors need to know where a page lives
+**Home | Discover | Grow | My Groups**, where **My Groups** reads **Next** for
+someone who is not in a group. Authors need to know where a page lives
 as well as what it says.
 
-Storing a page's place in the hierarchy, building the frame in the reader apps
-and introducing posts or templates are not yet designed. Each needs its own
+Showing the frame on iPhone is proposed in
+[STORY-030](../stories/STORY-030-show-pages-in-the-reader-frame-on-iphone.md).
+Storing a page's place in the hierarchy, knowing which groups a person belongs
+to and introducing posts or templates are not yet designed. Each needs its own
 story, and any contract changes must be agreed first.
 
 ## Success criteria
@@ -117,3 +120,4 @@ subsequent stories for media, relationships, and publishing.
 | ID | Story | Status |
 |---|---|---|
 | STORY-029 | [Visually compose page text](../stories/STORY-029-visually-compose-page-text.md) | In progress |
+| STORY-030 | [Show pages in the reader frame on iPhone](../stories/STORY-030-show-pages-in-the-reader-frame-on-iphone.md) | Proposed |

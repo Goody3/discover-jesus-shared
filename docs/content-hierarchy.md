@@ -29,7 +29,7 @@ should not build its own copy of similar content.
 ## Proposed hierarchy
 
 ```text
-Home  (bottom bar: Home | Discover | Grow | My Group)
+Home  (bottom bar: Home | Discover | Grow | My Groups)
 │
 ├── Discover Jesus            public, no sign-in, tightly curated
 │   ├── Who is Jesus?
@@ -45,12 +45,14 @@ Home  (bottom bar: Home | Discover | Grow | My Group)
 │   ├── Topics (marriage, parenting, money, grief, anxiety)
 │   └── Studies and series
 │
-├── My Group                  goes straight to the member's own group
-│   ├── This week
-│   ├── Current study         links into Grow
-│   ├── Prayer                private to the group
-│   ├── Calendar
-│   └── About us
+├── My Groups                 the groups the member belongs to
+│   └── Each group
+│       ├── This week
+│       ├── Current study     links into Grow
+│       ├── Prayer            private to the group
+│       ├── Calendar
+│       └── About us
+│                             shown as "Next" to anyone not in a group
 │
 └── My Church                 reached from Home
     ├── My campus (7): times, events, contacts
@@ -65,7 +67,11 @@ Every page is shown inside the same frame:
 
 - a header with breadcrumb navigation across the top;
 - the page content, which scrolls; and
-- the bottom menu: **Home | Discover | Grow | My Group**.
+- the bottom menu: **Home | Discover | Grow | My Groups**.
+
+A person can belong to several groups, and **My Groups** leads to all of them.
+For someone who is not in a group, that button reads **Next** and opens content
+about the importance of establishing community.
 
 My Church is reached from Home, so Home stays highlighted on its pages.
 
@@ -113,8 +119,10 @@ existing page" and a simple post option. These can be delivered in stages.
 ## Open questions
 
 - How many people, groups and authors should the first church plan for?
-- Is a member expected to belong to more than one group, and what does
-  **My Group** show then?
+- Does **My Groups** open a member's only group directly, or always list their
+  groups?
+- Is a signed-out visitor treated the same as someone not in a group? The
+  current assumption is yes.
 - Which group content is private, and who can see it?
-- What does **My Group** show to someone who is not signed in or has no group?
+- Who writes and maintains the community page behind **Next**?
 - Which content needs review before it is published?
