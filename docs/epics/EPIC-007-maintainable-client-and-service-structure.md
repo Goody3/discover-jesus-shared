@@ -1,4 +1,4 @@
-# EPIC-006. Maintainable client and service structure
+# EPIC-007. Maintainable client and service structure
 
 - **Status:** Proposed
 - **Owner:** TBD
@@ -6,7 +6,7 @@
   [vision.md](../vision.md). Supports the goal of adding churches and
   presentations without slowing delivery.
 - **Dependencies:** [EPIC-002](EPIC-002-automated-quality-gates-and-test-foundations.md)
-  tests must be in place first; [EPIC-005](EPIC-005-reliable-and-consistent-api-behavior.md)
+  tests must be in place first; [EPIC-006](EPIC-006-reliable-and-consistent-api-behavior.md)
   introduces the web data layer and iOS API client that this epic builds on.
 
 ## Need and opportunity
@@ -49,7 +49,7 @@ without changing user-visible behavior.
 
 - **Assumptions:** Behavior-preserving refactoring is verified by the existing
   and new tests.
-- **Dependencies:** EPIC-002, EPIC-005.
+- **Dependencies:** EPIC-002, EPIC-006.
 - **Risks:** Refactoring without adequate tests could introduce regressions;
   do not start a split until the relevant area is covered.
 

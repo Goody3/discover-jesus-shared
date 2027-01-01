@@ -97,3 +97,5 @@ split it into separate story documents and update the parent epic.
   complete for development; physical author-to-reader workflow accepted; EPIC-004.
 - [STORY-028. Register an account from iOS](STORY-028-register-an-account-from-ios.md) —
   complete for development; paired-account sign-in test deferred; EPIC-004.
+- [STORY-029. Visually compose page text](STORY-029-visually-compose-page-text.md) —
+  in progress; first visual authoring increment implemented locally; EPIC-005.

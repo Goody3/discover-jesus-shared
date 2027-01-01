@@ -5,7 +5,7 @@
 - **Vision alignment:** Platform vision outcomes are not yet defined; see
   [vision.md](../vision.md).
 - **Dependencies:** None identified. This epic should be delivered first so
-  later epics, especially [EPIC-006](EPIC-006-maintainable-client-and-service-structure.md),
+  later epics, especially [EPIC-007](EPIC-007-maintainable-client-and-service-structure.md),
   are protected by tests.
 
 ## Need and opportunity
@@ -57,7 +57,7 @@ cover the behavior that the platform depends on most.
 - **Dependencies:** None.
 - **Risks:** The large files named in the retrospectives may be hard to test
   before they are split; keep tests at the behavior level so they survive the
-  refactoring in EPIC-006.
+  refactoring in EPIC-007.
 
 ## Stories
 

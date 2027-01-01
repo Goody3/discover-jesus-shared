@@ -44,7 +44,7 @@ Implementation belongs in the `discover-jesus-web` repository.
 
 - New tests (see [STORY-010](STORY-010-add-web-component-and-api-tests.md)).
 - End-to-end browser tests.
-- Splitting large source files ([EPIC-006](../epics/EPIC-006-maintainable-client-and-service-structure.md)).
+- Splitting large source files ([EPIC-007](../epics/EPIC-007-maintainable-client-and-service-structure.md)).
 
 ## Dependencies and constraints
 

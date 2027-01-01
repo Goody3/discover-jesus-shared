@@ -1,11 +1,11 @@
-# EPIC-007. Accessible and localized content experience
+# EPIC-008. Accessible and localized content experience
 
 - **Status:** Proposed
 - **Owner:** TBD
 - **Vision alignment:** Supports the goal in [vision.md](../vision.md) that all
   users can hear the gospel and mature spiritually.
 - **Dependencies:** None identified. Easier after
-  [EPIC-006](EPIC-006-maintainable-client-and-service-structure.md), but it can
+  [EPIC-007](EPIC-007-maintainable-client-and-service-structure.md), but it can
   start earlier.
 
 ## Need and opportunity

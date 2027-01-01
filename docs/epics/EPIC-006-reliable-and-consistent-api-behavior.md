@@ -1,4 +1,4 @@
-# EPIC-005. Reliable and consistent API behavior
+# EPIC-006. Reliable and consistent API behavior
 
 - **Status:** Proposed
 - **Owner:** TBD

@@ -38,12 +38,15 @@ parent epic.
   UUID management migration started; legacy removal remains approval-gated.
 - [EPIC-004. Secure content authoring and access](EPIC-004-secure-content-authoring-and-access.md) —
   complete for the approved development scope; deferred checks remain documented.
-- [EPIC-005. Reliable and consistent API behavior](EPIC-005-reliable-and-consistent-api-behavior.md) —
+- [EPIC-005. Simple visual content authoring](EPIC-005-simple-visual-content-authoring.md) —
+  in progress; begin with visual page editing and evolve toward contextual,
+  curated content creation.
+- [EPIC-006. Reliable and consistent API behavior](EPIC-006-reliable-and-consistent-api-behavior.md) —
   proposed.
-- [EPIC-006. Maintainable client and service structure](EPIC-006-maintainable-client-and-service-structure.md) —
+- [EPIC-007. Maintainable client and service structure](EPIC-007-maintainable-client-and-service-structure.md) —
   proposed.
-- [EPIC-007. Accessible and localized content experience](EPIC-007-accessible-and-localized-content-experience.md) —
+- [EPIC-008. Accessible and localized content experience](EPIC-008-accessible-and-localized-content-experience.md) —
   proposed.
 
-EPIC-002 through EPIC-007 are numbered in the recommended implementation order.
-They come from the [Sprint 01 retrospectives](../retrospectives/Sprint01/).
+EPIC-002 through EPIC-004 and EPIC-006 through EPIC-008 retain the recommended
+implementation order from the [Sprint 01 retrospectives](../retrospectives/Sprint01/).
