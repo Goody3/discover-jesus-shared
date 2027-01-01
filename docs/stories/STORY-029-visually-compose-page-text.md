@@ -73,7 +73,8 @@ view does not edit; those must not be discarded.
   from the draft editor and cannot save its edits.
 - The preview now follows the EPIC-005 page frame from the proposed
   [content hierarchy](../content-hierarchy.md): a breadcrumb header and a Home,
-  Discover, Grow and My Group menu. A page's place is a demo-only choice held
+  Discover, Grow and My Groups menu, with Next in place of My Groups for a
+  reader who is not in a group. A page's place is a demo-only choice held
   in memory; published pages do not record it.
 - Readable published test pages were used to check headings, lists, scripture,
   and image controls. TestPage07 and TestPage11 returned HTTP 422 because their
